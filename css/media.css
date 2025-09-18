@@ -1,0 +1,272 @@
+/*  Extra small devices (portrait phones, less than 576px) */
+@media (max-width: 575.98px) {
+  /* header start  */
+  header {
+    padding: 5px 0;
+  }
+  .logo {
+    width: 180px;
+  }
+  .menu ul li a {
+    padding: 0 5px 5px 5px !important;
+  }
+  .btn-sign {
+    margin-left: 0;
+  }
+  /* header End */
+  /* banner start  */
+  .banner-img {
+    margin: 0;
+  }
+  .banner-text {
+    text-align: center;
+  }
+  .banner-p1 {
+    margin-top: 25px;
+  }
+  .banner-h1 {
+    margin: 10px 7px 10px;
+    font-size: 30px;
+    line-height: 45px;
+  }
+  .banner-p2 {
+    /* margin: 0 -5px; */
+    line-height: 25px;
+  }
+
+  /* bannner end  */
+  /* feature strat  */
+  .padding-b {
+    padding-bottom: 50px;
+}
+/* feature end  */
+  /* course start  */
+ .course-h2 {
+    font-size: 30px;
+}
+ .course-item {
+    margin: 30px 0 0;
+    padding: 15px 15px 20px;
+}
+.co-h {
+  
+    font-size: 20px;
+  
+}
+ .course-footer {
+    font-size: 13px;
+}
+
+  .course-left ul li img,
+  .course-right ul li img {
+    width: 20px;
+  }
+
+  .cli:not(:last-child) {
+    margin-right: 0px;
+  }
+
+  /* course end  */
+
+    /* Footer Top Start */
+  .footer-top {
+    text-align: center;
+    padding: 55px 0 20px;
+  }
+  .ft-details {
+    margin-bottom: 35px;
+    padding-right: 0;
+  }
+  .ft-links {
+    margin-bottom: 35px;
+  }
+  /* Footer Top  End */
+}
+
+/* Small devices (landscape phones, 576px and up) */
+@media (min-width: 576px) and (max-width: 767.98px) {
+  header {
+    /* header start  */
+    padding: 5px 0;
+  }
+  .logo {
+    width: 190px;
+  }
+  .menu ul li a {
+    padding: 0 5px 5px 5px !important;
+  }
+  .btn-sign {
+    margin-left: 0;
+  }
+  /* header end  */
+  /* banner start  */
+  .banner-img {
+    margin: 0 60px;
+  }
+  .banner-text {
+    text-align: center;
+  }
+  .banner-p1 {
+    margin-top: 50px;
+  }
+  .banner-h1 {
+    margin: 10px 86px 10px;
+    font-size: 31px;
+    line-height: 41px;
+  }
+  banner-p2 {
+    line-height: 27px;
+    margin: 0 117px;
+  }
+
+  /* bannner end  */
+  /* feature start  */
+  .padding-b {
+    padding-bottom: 70px;
+}
+/* feature end  */
+
+  /* course start  */
+  .course-h2 {
+    font-size: 32px;
+  }
+  .course-item {
+    margin: 40px 18px 0;
+    padding: 20px 25px 30px;
+  }
+  .course-footer {
+    font-size: 16px;
+  }
+
+  .course-left ul li img,
+  .course-right ul li img {
+    width: 20px;
+  }
+
+  .cli:not(:last-child) {
+    margin-right: 0px;
+  }
+
+  /* course end  */
+
+  /* testimonial start  */
+  .t-img {
+    padding: 0 130px 20px;
+}
+  /* testimonial end  */
+
+
+   /* Footer Top  Start  */
+  .footer-top {
+    text-align: center;
+  }
+  .ft-details {
+    margin-bottom: 35px;
+    padding-right: 70px;
+    padding-left: 70px;
+  }
+  /* Footer Top  End  */
+}
+
+/* Medium devices (tablets, 768px and up) */
+@media (min-width: 768px) and (max-width: 991.98px) {
+  /* header start  */
+  header {
+    padding: 10px 0;
+  }
+  .menu ul li a {
+    padding: 0 5px 5px 5px !important;
+  }
+  .btn-sign {
+    margin-left: 0;
+  }
+  /* header end  */
+  /* banner start  */
+  .banner-img {
+    margin: 0 50px;
+  }
+  .banner-text {
+    text-align: center;
+  }
+  .banner-p1 {
+    margin-top: 50px;
+  }
+  .banner-h1 {
+    margin: 10px 153px 20px;
+    font-size: 35px;
+    line-height: 45px;
+  }
+  .banner-p2 {
+    line-height: 27px;
+    margin: 0 117px;
+  }
+  /* bannner end  */
+
+  /* course start  */
+  .course-h2 {
+    font-size: 30px;
+  }
+
+  .course-item {
+    margin: 40px 120px 0;
+  }
+
+  /* course end  */
+
+  /* Footer Top  Start  */
+  .footer-top {
+    text-align: center;
+  }
+  .ft-details {
+    margin-bottom: 35px;
+    padding-right: 80px;
+    padding-left: 80px;
+  }
+  /* Footer Top  End  */
+}
+
+/* Large devices (desktops, 992px and up) */
+@media (min-width: 992px) and (max-width: 1199.98px) {
+  /* banner strat   */
+  .banner-p1 {
+    margin-top: 29px;
+  }
+  .banner-h1 {
+    margin: 10px 50px 20px 0px;
+  }
+  /* banner end  */
+
+  /* course start  */
+  .course-item {
+    padding: 20px 15px 25px;
+  }
+  .course-left ul li img,
+  .course-right ul li img {
+    width: 20px;
+  }
+
+  .cli:not(:last-child) {
+    margin-right: 0px;
+  }
+  .course-footer {
+    font-size: 14px;
+  }
+}
+
+/* course end  *
+}
+
+/* Extra large devices (large desktops, 1200px and up) */
+@media (min-width: 1200px) {
+}
+
+
+/* Extra Extra large devices (large desktops, 1400px and up)*/
+@media (min-width: 1400px) {
+  
+ /* Footer Top Start */
+  .ft-details {
+    padding-right: 130px;
+  }
+  /* Footer Top  End  */
+}

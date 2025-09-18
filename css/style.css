@@ -1,0 +1,216 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;700&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Roboto:ital@0;1&display=swap");
+/* commos css */
+body {
+  font-family: "Poppins", sans-serif;
+  color: black;
+  font-size: 16px;
+  font-weight: 400;
+}
+/* commos css end */
+/* header start  */
+header {
+  background-color: #f0fff0;
+  padding: 15px 0;
+}
+.c-nav {
+}
+.logo {
+}
+.menu {
+}
+.menu ul li a {
+  color: black;
+  padding: 0 25px !important;
+}
+.menu ul li a:hover {
+  color: red;
+}
+.cm-btn {
+  background-color: #21b573;
+  border-radius: 33px;
+  color: white;
+  border: 0;
+}
+.cm-btn:hover {
+  transition: 0.5s;
+  background-color: #fd511a !important;
+}
+
+.btn-sign {
+  padding: 12px 28px;
+  margin-left: 15px;
+}
+
+/* header end  */
+/* banner start  */
+.banner {
+  background-color: #f0fff0;
+  padding-bottom: 65px;
+}
+.banner-text {
+}
+.banner-p1 {
+  color: #fd511a;
+  margin-top: 90px;
+}
+.banner-h1 {
+  margin: 10px 120px 20px 0px;
+  font-weight: 700;
+  font-size: 48px;
+  line-height: 70px;
+}
+.banner-h1 span {
+  color: #21b573;
+}
+.banner-p2 {
+  line-height: 36px;
+}
+.banner-b {
+  padding: 12px 36px;
+  margin-top: 15px;
+}
+.banner-img {
+}
+/* banner end  */
+/* feature start */
+.feature {
+}
+.padding-b {
+  padding-bottom: 100px;
+}
+.feature-item {
+  margin: 40px 0 0;
+  padding: 55px 0 50px;
+  background-color: #f0fff0;
+  border-radius: 15px;
+  transition: 0.5s;
+}
+.feature-item:hover {
+  background-color: white;
+  box-shadow: 0px 20px 40px 0px #0000001a;
+}
+.feature-img {
+  width: 75px;
+  height: 80px;
+}
+.f-h2 {
+  padding: 20px 0 0;
+  font-weight: 500;
+  font-size: 24px;
+  color: black;
+}
+.f-p {
+}
+/* feature end  */
+
+/* Course Strat  */
+.course {
+}
+
+.course-h2{
+  font-weight: 700;
+  font-size: 36px;
+}
+/* items start  */
+
+.course-item {
+  margin: 60px 0 0;
+  border-radius: 10px;
+  box-shadow: 0px 10px 40px 0px #0000001a;
+  padding: 25px 20px 30px;
+}
+
+.course-img {
+}
+.co-h {
+  margin: 20px 0 5px;
+  font-weight: 500;
+  font-size: 24px;
+  color: black;
+}
+.co-para {
+}
+.co-btn {
+  margin: 20px 0 35px;
+  padding: 8px 28px;
+}
+.course-footer {
+}
+
+.course-left {
+}
+.course-right {
+}
+.cli:not(:last-child){
+  margin-right: 6px;
+}
+
+.course-left ul li  img, .course-right ul li  img{} 
+.course-left ul li  span, .course-right ul li  span{
+ font-weight: 500; 
+ 
+}
+/* Course End  */
+/* testimonial start  */
+ .t-item{
+  margin-top: 60px;
+ }
+ .t-img img{}
+ .t-text{ 
+  text-align: center;
+ }
+ .t-text p{
+  
+ }
+/* testimoni end  */
+
+/* Footer Top Start */
+.footer-top {
+  padding: 55px 0 55px;
+  background-color: #282531;
+}
+.ft-details {
+  padding-right: 120px;
+}
+.ft-details p {
+  color: white;
+  line-height: 30px;
+}
+.ft-links {
+}
+.ft-links h2 {
+  margin-bottom: 8px;
+  font-size: 18px;
+  font-weight: 700;
+  color: white;
+  line-height: 30px;
+}
+.ft-links ul li a {
+  margin-bottom: 8px;
+  display: block;
+  color: white;
+  text-decoration: none;
+}
+.ft-links ul li a:hover {
+  color: red;
+}
+/* Footer Top End  */
+
+/* Footer  Start */
+footer {
+  padding: 20px 0 30px;
+  background-color: #282531;
+}
+footer p {
+  color: white;
+  line-height: 30px;
+}
+footer p a {
+  color: white;
+  text-decoration: none;
+}
+footer p a:hover {
+  color: red;
+}
+/* Footer  End  */
